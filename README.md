@@ -1,6 +1,6 @@
 # xTalk Classic Icons
 
-181 icons in the spirit of the HyperCard era, redrawn as vector art for today's
+182 icons in the spirit of the HyperCard era, redrawn as vector art for today's
 screens: an homage to the xTalk of 1987, for xTalk stacks now.
 
 ![All the icons, with their numbers and names](preview.png)
